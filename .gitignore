@@ -1,0 +1,99 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+*.pip
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.npm
+package-lock.json
+yarn.lock
+
+# Expo & React Native
+.expo/
+.expo-shared/
+dist/
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Logs
+*.log
+logs/
+lerna-debug.log*
+
+# Machine Learning Models (keep only source, ignore large trained models)
+*.h5
+*.keras
+*.pkl
+*.joblib
+*.model
+
+# Datasets (if too large, uncomment)
+ai_training/dataset/
+
+# OS
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+.cache/
+*.cache
+
+# Docker
+docker-compose.override.yml
+
+# Miscellaneous
+.env.backup
+.env.*.backup
+*.bak
+.project
+.classpath
+*.c9/
+*.iml
+*.sublime-workspace
